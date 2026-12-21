@@ -14,6 +14,10 @@ I use this space to explain new concepts in my own words. When something surpris
 
 I practice one idea at a time. For example, when working with a list of tasks, I might start by counting completed items, then check what happens when the list is empty or a task has no status.
 
+## [Business Learning Lab](https://github.com/savantbounty-max/business-learning-lab)
+
+Corporate Finance and Marketing each have space for concepts, mini-exercises and mini-projects.
+
 [Browse my public repositories](https://github.com/savantbounty-max?tab=repositories)
 
 ## Professional Projects

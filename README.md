@@ -16,7 +16,7 @@ I practice one idea at a time. For example, when working with a list of tasks, I
 
 ## [Business Learning Lab](https://github.com/savantbounty-max/business-learning-lab)
 
-Corporate Finance and Marketing each have space for concepts, mini-exercises and mini-projects.
+Concepts in Corporate Finance, Marketing and Strategy.
 
 [Browse my public repositories](https://github.com/savantbounty-max?tab=repositories)
 

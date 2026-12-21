@@ -4,7 +4,7 @@ I have an MBA and previously managed technology projects. In that role, I learne
 
 ## [Engineering Learning Lab](https://github.com/savantbounty-max/engineering-learning-lab)
 
-[Python](https://github.com/savantbounty-max/engineering-learning-lab/tree/main/python) is the active discipline. Each discipline has space for concepts, mini-exercises and mini-projects.
+Each discipline has space for concepts, mini-exercises and mini-projects.
 
 ### Learning notebook
 

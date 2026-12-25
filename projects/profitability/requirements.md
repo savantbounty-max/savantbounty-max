@@ -1,6 +1,6 @@
 # P01 · Itemized café costs
 
-**v0.2 requirements draft** · [Working calculator](README.md) · [Baseline tests](test_simulator.py)
+**v0.2 requirements baseline** · [Working calculator](README.md) · [Baseline tests](test_simulator.py)
 
 ## Decision and users
 
@@ -31,7 +31,7 @@ All amounts below are illustrative rupees. B denotes existing behaviour and R de
 | R3 | Keep monthly overhead separate | Rent ₹70,000 and salaries ₹30,000 sum to ₹100,000. Changing volume leaves this total unchanged. |
 | R4 | Compare prices using either input mode | Itemized and flat inputs reproduce B1 and B2. Reject a user-supplied flat amount combined with itemized inputs. Defaults must not trigger a conflict. |
 | R5 | Explain infeasible targets | At a price of ₹150 with ₹150 unit cost and positive overhead, show unreachable. A zero required amount needs zero sales. |
-| R6 | Preserve precision when allocating costs | Proposed policy: ₹100 across three portions totals ₹100 for three sales. Use exact ratios for thresholds and round only displayed amounts. Flag any displayed rounding difference. |
+| R6 | Preserve precision when allocating costs | Accepted policy: ₹100 across three portions totals ₹100 for three sales. Use exact ratios for thresholds and round only displayed amounts. Flag any displayed rounding difference. |
 
 ## Quality and scope
 
@@ -41,10 +41,10 @@ All amounts below are illustrative rupees. B denotes existing behaviour and R de
 
 One product, one currency with two decimal places and one month per calculation. Assume constant unit costs and proportional allocation over usable output. Whole-batch purchasing constraints, unsold stock, taxes, price elasticity, multiple products and forecasts remain outside this release.
 
-## Evidence and open decisions
+## Evidence and scope decisions
 
-The current CLI and its tests establish B1–B2. A local rerun passed eight tests. At 1,090 and 1,091 sales the observed profits were ₹19,900 and ₹20,010. All R items remain proposals.
+The current CLI and its tests establish B1–B2. A local rerun passed eight tests. At 1,090 and 1,091 sales the observed profits were ₹19,900 and ₹20,010. R1–R6 define the intended release and await implementation.
 
 For a pilot, measure time to prepare a comparison, number of corrected cost entries and whether an owner can independently reproduce the result. Establish a manual baseline before claiming time savings.
 
-Confirm whether yield means usable or sold portions, whether labour is per batch or monthly for the case, and whether proportional allocation fits the buying process. These choices affect the break-even calculation.
+Use usable portions after waste. Classify labour by its actual basis (batch, per meal or monthly) and count each expense once. Preserve exact allocations through computation and round only displayed amounts. See the [technical feasibility study](feasibility.md).

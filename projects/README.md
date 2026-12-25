@@ -2,7 +2,7 @@
 
 [Shivam Prasad](https://github.com/savantbounty-max) · [Professional case studies](https://business-ai-portfolio.vercel.app/)
 
-**Available now** · [P01 — Business Profitability Simulator](profitability/README.md) includes runnable Python, a pricing case and six automated tests.
+**Available now** · [P01 — Business Profitability Simulator](profitability/README.md) includes runnable Python, a pricing case and eight automated tests.
 
 **Planned** · P02–P13 are project briefs. The evaluation column describes the evidence each build should produce. No performance results are claimed for planned work.
 

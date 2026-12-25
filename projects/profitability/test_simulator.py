@@ -1,8 +1,20 @@
 import unittest
-from simulator import cents, money, scenario
+from simulator import cents, money, scenario, units_needed
 
 
 class ProfitTests(unittest.TestCase):
+    def test_preserve_profit(self):
+        fixed, target = cents("100000"), cents("20000")
+        required = units_needed(cents("110"), fixed + target)
+        self.assertEqual(required, 1091)
+        self.assertEqual(scenario(26000, 15000, fixed, required)[2], cents("20010"))
+        self.assertEqual(scenario(26000, 15000, fixed, required - 1)[2], cents("19900"))
+
+    def test_target_boundaries(self):
+        self.assertEqual(units_needed(100, 300), 3)
+        self.assertEqual(units_needed(0, 0), 0)
+        self.assertIsNone(units_needed(-1, 100))
+
     def test_base_case(self):
         self.assertEqual(scenario(25000, 15000, 10000000, 1200),
                          (10000, 1000, 2000000))

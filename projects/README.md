@@ -6,6 +6,19 @@
 
 **Planned** · P02–P13 are project briefs. The evaluation column describes the evidence each build should produce. No performance results are claimed for planned work.
 
+## Two foundational builds
+
+These complete the 15-project roadmap alongside the 13 business projects. The published product work starts with P01.
+
+| Build | Current evidence | Proposed evolution |
+| --- | --- | --- |
+| F01 · Bagels | Private lab implementation | Deduction engine with adaptive hints |
+| F02 · Dice Roller | Design and code draft | Probability simulation service |
+
+## Current product decision
+
+[P01 itemized costs](profitability/requirements.md) explores how a café can trace a meal estimate back to ingredients, batch yield and overhead. This is a requirements draft. The current CLI accepts a flat unit cost.
+
 ## Python and automation
 
 | Project | Decision | Evidence |

@@ -1,5 +1,7 @@
 # Business Profitability Simulator
 
+[Next release · itemized cost requirements](requirements.md) — proposed scope for v0.2. The commands below run the current flat-cost calculator.
+
 **How much volume could a café lose after raising its price and still earn the same monthly profit?**
 
 A café sells 1,200 meals at ₹250 each. Each costs ₹150 to prepare, and monthly fixed costs are ₹100,000. At ₹260, it needs to sell **1,091 meals** to preserve its ₹20,000 monthly profit. That leaves room for 109 fewer sales. All figures are illustrative.

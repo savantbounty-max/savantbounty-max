@@ -14,7 +14,7 @@ How many meal sales could a café lose after raising its meal price from ₹250 
 
 In this illustrative case, the café can sell **109 fewer meals** out of 1,200. The Python tool compares prices, calculates break-even volume and flags cases where sales cannot cover fixed costs.
 
-[Run the example](https://github.com/savantbounty-max/savantbounty-max/tree/main/projects/profitability#run-the-comparison) · [Read the code](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/profitability/simulator.py) · [Inspect the six tests](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/profitability/test_simulator.py)
+[Run the example](https://github.com/savantbounty-max/savantbounty-max/tree/main/projects/profitability#run-the-comparison) · [Read the code](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/profitability/simulator.py) · [Inspect the eight tests](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/profitability/test_simulator.py)
 
 ## Professional projects
 

@@ -1,6 +1,6 @@
 # Business Profitability Simulator
 
-[Next release · itemized cost requirements](requirements.md) — proposed scope for v0.2. The commands below run the current flat-cost calculator.
+[Next release · itemized cost requirements](requirements.md) · [Technical feasibility and reproducible comparison](feasibility.md). The commands below run the current flat-cost calculator.
 
 **How much volume could a café lose after raising its price and still earn the same monthly profit?**
 

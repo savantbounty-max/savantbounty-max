@@ -4,7 +4,7 @@
 
 I managed technology projects for public-sector clients and earned my MBA at POLIMI Graduate School of Management. I now build and test software around the decisions I encountered in project delivery. Where does a process slow down? Which change is worth funding? How will we know it worked?
 
-[Professional case studies](https://business-ai-portfolio.vercel.app/) · [13-project engineering roadmap](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/README.md)
+[Professional case studies](https://business-ai-portfolio.vercel.app/) · [15-project engineering roadmap](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/README.md)
 
 ## Featured build
 
@@ -26,6 +26,10 @@ My [case studies](https://business-ai-portfolio.vercel.app/) cover three decisio
 | RichMinds | Coordinate public-sector technology delivery across vendors, infrastructure and reporting. |
 | Hilti Italy | Examine a business problem through a consulting engagement and subsequent analysis. |
 
-## Next build
+## Next release under review
+
+[Itemized café costs](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/profitability/requirements.md) will let an owner trace the cost of a meal back to its ingredients, batch yield and packaging. The proposed release keeps the existing calculator available.
+
+## Next project
 
 The **Business Risk Simulator** will extend the café case by modelling uncertain demand. The question is how often a price increase could leave the café below its profit target. The [full roadmap](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/README.md) leads from Python automation to RetailOps AI, a planned store prioritization and visit planning platform.

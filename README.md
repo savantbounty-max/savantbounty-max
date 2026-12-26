@@ -2,7 +2,7 @@
 
 **AI product management · Digital transformation · Python engineering**
 
-I managed technology projects for public-sector clients and earned my MBA at POLIMI Graduate School of Management. I now build and test software around the decisions I encountered in project delivery. Where does a process slow down? Which change is worth funding? How will we know it worked?
+I managed technology projects for diverse clients and earned my MBA at POLIMI Graduate School of Management. I now build and test software around the decisions I encountered in project delivery. Where does a process slow down? Which change is worth funding? How will we know it worked?
 
 [Professional case studies](https://business-ai-portfolio.vercel.app/) · [Engineering portfolio and roadmap](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/README.md)
 

@@ -55,3 +55,5 @@ These complete the 15-project roadmap alongside the 13 business projects. The pu
 ## Publishing approach
 
 Each working build gets a direct link, a reproducible example, test results and limitations. The profile highlights runnable work. This page tracks the full sequence. Examples use synthetic or explicitly authorized data.
+
+For selected projects, I plan to test useful free versions with prospective users. Repeat use and customer feedback will guide which paid features to explore.

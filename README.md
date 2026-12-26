@@ -30,6 +30,8 @@ My [case studies](https://business-ai-portfolio.vercel.app/) cover three decisio
 
 [Itemized café costs](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/profitability/requirements.md) will let an owner trace the cost of a meal back to its ingredients, batch yield and packaging. The proposed release keeps the existing calculator available.
 
+I plan to test a free profitability calculator with café owners and explore optional paid tools for repeat use.
+
 ## Next project
 
 The **Business Risk Simulator** will extend the café case by modelling uncertain demand. The question is how often a price increase could leave the café below its profit target. The [full roadmap](https://github.com/savantbounty-max/savantbounty-max/blob/main/projects/README.md) leads from Python automation to RetailOps AI, a planned store prioritization and visit planning platform.
